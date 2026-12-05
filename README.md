@@ -1,16 +1,24 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Anas-Kudo/Anas-Kudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Anas Hamdoun
 
-Here are some ideas to get you started:
+Math-minded engineer. I like problems with a proof, and apps with a purpose.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Work profile](https://img.shields.io/badge/Work-%40Anas--Signifikant-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/Anas-Signifikant)
+
+</div>
+
+---
+
+## Work activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+  <img src="assets/contributions-light.svg" alt="Contribution calendar of my work account" width="100%">
+</picture>
+
+<sub>Contributions from my work account, <a href="https://github.com/Anas-Signifikant">@Anas-Signifikant</a>.</sub>
+
+</div>
