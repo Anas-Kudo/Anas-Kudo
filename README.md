@@ -2,7 +2,7 @@
 
 # Anas Hamdoun
 
-Math-minded engineer. I like problems with a proof, and apps with a purpose.
+Math-minded software engineer. I like problems with a proof, and apps with a purpose.
 
 [![Work profile](https://img.shields.io/badge/Work-%40Anas--Signifikant-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/Anas-Signifikant)
 
@@ -10,7 +10,7 @@ Math-minded engineer. I like problems with a proof, and apps with a purpose.
 
 ---
 
-## Work activity
+## Professional activity
 
 <div align="center">
 
@@ -19,6 +19,6 @@ Math-minded engineer. I like problems with a proof, and apps with a purpose.
   <img src="assets/contributions-light.svg" alt="Contribution calendar of my work account" width="100%">
 </picture>
 
-<sub>Contributions from my work account, <a href="https://github.com/Anas-Signifikant">@Anas-Signifikant</a>.</sub>
+<sub>Contributions from my <a href="https://github.com/Anas-Signifikant">work account</a>.</sub>
 
 </div>
