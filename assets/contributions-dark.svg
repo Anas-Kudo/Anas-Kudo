@@ -386,6 +386,7 @@
     <rect x="786" y="80" width="11" height="11" rx="2" fill="#151b23"/>
     <rect x="786" y="94" width="11" height="11" rx="2" fill="#151b23"/>
     <rect x="786" y="108" width="11" height="11" rx="2" fill="#151b23"/>
+    <rect x="786" y="122" width="11" height="11" rx="2" fill="#151b23"/>
   </g>
   <g>
     <text x="686" y="208" text-anchor="end" fill="#8b949e" font-size="12" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Less</text>
