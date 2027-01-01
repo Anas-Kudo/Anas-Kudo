@@ -388,6 +388,7 @@
     <rect x="786" y="108" width="11" height="11" rx="2" fill="#ebedf0" stroke="rgba(31,35,40,0.06)" stroke-width="1"/>
     <rect x="786" y="122" width="11" height="11" rx="2" fill="#ebedf0" stroke="rgba(31,35,40,0.06)" stroke-width="1"/>
     <rect x="786" y="136" width="11" height="11" rx="2" fill="#ebedf0" stroke="rgba(31,35,40,0.06)" stroke-width="1"/>
+    <rect x="786" y="150" width="11" height="11" rx="2" fill="#ebedf0" stroke="rgba(31,35,40,0.06)" stroke-width="1"/>
   </g>
   <g>
     <text x="686" y="208" text-anchor="end" fill="#59636e" font-size="12" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Less</text>
